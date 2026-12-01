@@ -40,7 +40,7 @@ Flags are made using Wikipedia images
     // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
-        {"flag": "0/01/Flag_of_California.svg", "greeting": "I have never lived in any other place besides California.", "description": "California - forever"},
+        {"flag": "0/01/Flag_of_California.svg", "greeting": "I have never lived in any other place besides California.", "description": "California - forever :)"},
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
@@ -79,16 +79,16 @@ Flags are made using Wikipedia images
 Here is what I did in California:
 
 - 🏫 I went to the Elementary School Stone Ranch
-- 🏫 Went to Oak Valley for middle school, took GTT as my elective.
+- 🏫 Went to Oak Valley for middle school, took 2 years of GTT as my elective.
 - 🏫 Now in Del norte, 9th grade freshman, taking Computer Animaton and CS.
 
 ### Culture, Family, and Fun
 
-My hobbies are reading, drawing, and playing video games with my brother. 
+My hobbies are reading, drawing, and playing video games with my brother. I have been to London, Paris, Hawaii, and soon Japan for our 2026 Christmas trip.
 
 - I grew up with being vegetarian as family traditon, not for religon.
 - My family is bigger on my mother's side, and I grew up with some cousins, which we go on family trips with sometimes. I have a younger brother, two cats and two dogs, all girl pets. 
-- The gallery of pics has some 
+- I have done some CS before, but not much. My Dad works in that profession, and my mother used to be a teacher, now substitute after having me and my brother.
 
 <comment>
 Gallery of Pics
