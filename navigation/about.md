@@ -79,14 +79,14 @@ Flags are made using Wikipedia images
 Here is what I did in California:
 
 - 🏫 I went to the Elementary School Stone Ranch
-- 🏫 Went to Oak Valley for middle school
-- 🏫 Now in Del norte, 9th grade freshman.
+- 🏫 Went to Oak Valley for middle school, took GTT as my elective.
+- 🏫 Now in Del norte, 9th grade freshman, taking Computer Animaton and CS.
 
 ### Culture, Family, and Fun
 
+My hobbies are reading, drawing, and playing video games with my brother. 
 
-
-- I grew up with being vegetarian as family traditon, not for religon
+- I grew up with being vegetarian as family traditon, not for religon.
 - My family is bigger on my mother's side, and I grew up with some cousins, which we go on family trips with sometimes. I have a younger brother, two cats and two dogs, all girl pets. 
 - The gallery of pics has some 
 
