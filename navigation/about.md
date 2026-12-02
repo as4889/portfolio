@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - missionary.jpg
+  - Minne.heic
   - john_tamara.jpg
   - tamara_fam.jpg
   - surf.jpg
