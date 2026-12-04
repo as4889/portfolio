@@ -4,23 +4,12 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - missionary.jpg
-  - john_tamara.jpg
-  - tamara_fam.jpg
-  - surf.jpg
-  - john_lora.jpg
-  - lora_fam.jpg
-  - lora_fam2.jpg
-  - pj_party.jpg
-  - trent_family.png
-  - claire.jpg
-  - grandkids.jpg
-  - farm.jpg
+  - IMG_4198
 ---
 
 <!-- markdownlint-disable MD033 -->
 
-## As a conversation Starter
+## Some stuff about me:
 
 Here are some places I have lived.
 
@@ -40,10 +29,7 @@ Flags are made using Wikipedia images
     // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
-        {"flag": "0/01/Flag_of_California.svg", "greeting": "Hey", "description": "California - forever"},
-        {"flag": "b/b9/Flag_of_Oregon.svg", "greeting": "Hi", "description": "Oregon - 9 years"},
-        {"flag": "b/be/Flag_of_England.svg", "greeting": "Alright mate", "description": "England - 2 years"},
-        {"flag": "e/ef/Flag_of_Hawaii.svg", "greeting": "Aloha", "description": "Hawaii - 2 years"},
+        {"flag": "0/01/Flag_of_California.svg", "greeting": "I have never lived in any other place besides California.", "description": "California - forever :)"},
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
@@ -79,25 +65,30 @@ Flags are made using Wikipedia images
 
 ### Journey through Life
 
-Here is what I did at those places
+Here is what I did in California:
 
-- 🏫 Lots of Elementary Schools in Tucson, LA, Honolulu, and Glendale (CA)
-- 🏫 Middle and High School in Glendale (CA), Hoover High graduated '77
-- 🎓 Glendale CA Community College, UCLA Extension, LA Wilshire Computer Tech School '77 to '79
-- ⛪ England, London Missionary for Church of Jesus Christ of Latter-day Saints '79 to '81
-- 💼 Culver City, Glendale CA founder at Ashton-Tate, original PC's dBase 2 and 3 '82 to '87
-- 🎓 Eugene Oregon Undergraduate CompSci Degree at University of Oregon (Go Ducks!) '89 to '91
-- 💼 Eugene Oregon, founder and owner @ Microniche `88, Point Control CAD CAM developer '91 to '96
-- 🏢 San Diego CA Qualcomm, Satellite Comm and 1st Mobile OS (BREW) '96 to '19
-- 👨‍🏫 San Diego CA Teacher of Computer Science @ Del Norte High School San Diego '19 to present
+- 🏫 I went to the Elementary School Stone Ranch
+- 🏫 Went to Oak Valley for middle school, took 2 years of GTT as my elective.
+- 🏫 Now in Del norte, 9th grade freshman, taking Computer Animaton and CS.
 
 ### Culture, Family, and Fun
 
-Everything for me, as for many others, revolves around family and faith.
+My hobbies are reading, drawing, and playing video games with my brother. I have been to London, Paris, Hawaii, and soon Japan for our 2026 Christmas trip.
 
-- My mother told me that I was Danish, English. and Irish, here is my researched [family tree]({{site.baseurl}}/images/about/familytree.png)
-- My family is pretty big as I have been married twice, my 1st wife passed away.  We have had 5 kids, 4 adopted by me, 1 biological.  Plus, there are three grandkids.  My name to my grandkids is Abuilito.
-- The gallery of pics has some of my family, fun, culture and faith memories.
+- I grew up with being vegetarian as family traditon, not for religon.
+- My family is bigger on my mother's side, and I grew up with some cousins, which we go on family trips with sometimes. I have a younger brother, two cats and two dogs, all girl pets. 
+- I have done some CS before, but not much. My Dad works in that profession, and my mother used to be a teacher, now substitute after having me and my brother.
+- I like reading manga and watching anime like Jjk, Bungo stray dogs, and so on. 
+- I have been watching marvel ever since I was young, and am excited for Doomsday.
+
+## Traveling
+
+My family travels occasionally, mostly out of country, and it is always fun to take pictures there.
+
+- I have been to Hawaii's islands, Moai and Kauai, and thats why my cats are named hawaii and kauai. Last time we were at Moai, my parents let me take one of my friends, and it was one of the best trips I've ever had
+- I have been on two alaska cruises, one when I was little, and one that was a few years ago. We got to see the glaciers and unfortunatly how much smaller they were.
+- I went to Europe two years ago, visting Paris, and we went up the effeil tower. We also vistited multiple museums and monuments.
+
 
 <comment>
 Gallery of Pics
@@ -117,3 +108,30 @@ Assign the one-per-line front matter list for the gallery iteration.
   </div>
   {% endfor %}
 </div>
+<!-- Section 3: Image Galley is made using Style and HTML and GitHub /images -->
+
+
+<style>
+    .image-gallery {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 10px;
+        }
+
+
+    .image-gallery img {
+        max-height: 150px;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+</style>
+
+
+<!-- This grid_container class is used by CSS styling and the id is used by JavaScript connection -->
+<div class="grid-container" id="grid_container">
+    <!-- content will be added here by JavaScript -->
+</div> 
+<img src="{{site.baseurl}}/images/about/IMG_4600" alt="First image">
+<img src="{{site.baseurl}}/images/about/IMG_4198.jpg" alt="Second image">
+<img src="{{site.baseurl}}/images/about/MY BROTHER.jpg" alt="Second image">
