@@ -4,12 +4,12 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - IMG_4198.
+  - IMG_4198
 ---
 
 <!-- markdownlint-disable MD033 -->
 
-## As a conversation Starter,
+## Some stuff about me:
 
 Here are some places I have lived.
 
@@ -108,3 +108,30 @@ Assign the one-per-line front matter list for the gallery iteration.
   </div>
   {% endfor %}
 </div>
+<!-- Section 3: Image Galley is made using Style and HTML and GitHub /images -->
+
+
+<style>
+    .image-gallery {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 10px;
+        }
+
+
+    .image-gallery img {
+        max-height: 150px;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+</style>
+
+
+<!-- This grid_container class is used by CSS styling and the id is used by JavaScript connection -->
+<div class="grid-container" id="grid_container">
+    <!-- content will be added here by JavaScript -->
+</div> 
+<img src="{{site.baseurl}}/images/about/IMG_4600" alt="First image">
+<img src="{{site.baseurl}}/images/about/IMG_4198.jpg" alt="Second image">
+<img src="{{site.baseurl}}/images/about/MY BROTHER.jpg" alt="Second image">
