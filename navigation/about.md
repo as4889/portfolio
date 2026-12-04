@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - 
+  - IMG_4198.
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -79,6 +79,7 @@ My hobbies are reading, drawing, and playing video games with my brother. I have
 - My family is bigger on my mother's side, and I grew up with some cousins, which we go on family trips with sometimes. I have a younger brother, two cats and two dogs, all girl pets. 
 - I have done some CS before, but not much. My Dad works in that profession, and my mother used to be a teacher, now substitute after having me and my brother.
 - I like reading manga and watching anime like Jjk, Bungo stray dogs, and so on. 
+- I have been watching marvel ever since I was young, and am excited for Doomsday.
 
 ## Traveling
 
@@ -87,6 +88,7 @@ My family travels occasionally, mostly out of country, and it is always fun to t
 - I have been to Hawaii's islands, Moai and Kauai, and thats why my cats are named hawaii and kauai. Last time we were at Moai, my parents let me take one of my friends, and it was one of the best trips I've ever had
 - I have been on two alaska cruises, one when I was little, and one that was a few years ago. We got to see the glaciers and unfortunatly how much smaller they were.
 - I went to Europe two years ago, visting Paris, and we went up the effeil tower. We also vistited multiple museums and monuments.
+
 
 <comment>
 Gallery of Pics
