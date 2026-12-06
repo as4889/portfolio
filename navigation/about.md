@@ -30,6 +30,7 @@ Flags are made using Wikipedia images
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
         {"flag": "0/01/Flag_of_California.svg", "greeting": "I have never lived in any other place besides California.", "description": "California - forever :)"},
+        {"flag": "0/02/Flag_of_the_United_Kingdom.svg", "greeting": "I went to Europe a few years ago and was .", "description": "California - forever :)"},
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
