@@ -4,7 +4,14 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - IMG_4198
+  - IMG_4994.jpg
+  - IMG_4459.jpg
+  - IMG_4029.jpg
+  - IMG_3737.jpg
+  - IMG_3270.jpg
+  - IMG_3222.jpg
+  - IMG_3138.jpg
+  - IMG_3093.jpg
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -30,7 +37,8 @@ Flags are made using Wikipedia images
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
         {"flag": "0/01/Flag_of_California.svg", "greeting": "I have never lived in any other place besides California.", "description": "California - forever :)"},
-        {"flag": "0/02/Flag_of_the_United_Kingdom.svg", "greeting": "I went to Europe a few years ago and was .", "description": "California - forever :)"},
+        {"flag": "a/a5/Flag_of_the_United_Kingdom_(1-2).svg", "greeting": "I went to Europe last year with my family.", "description": "Europe"},
+        {"flag": "f/fc/Flag_of_Mexico.svg", "greeting": "I went to Cabo a few years ago with my family.", "description": "Europe"},
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
@@ -87,8 +95,8 @@ My hobbies are reading, drawing, and playing video games with my brother. I have
 My family travels occasionally, mostly out of country, and it is always fun to take pictures there.
 
 - I have been to Hawaii's islands, Moai and Kauai, and thats why my cats are named hawaii and kauai. Last time we were at Moai, my parents let me take one of my friends, and it was one of the best trips I've ever had
-- I have been on two alaska cruises, one when I was little, and one that was a few years ago. We got to see the glaciers and unfortunatly how much smaller they were.
-- I went to Europe two years ago, visting Paris, and we went up the effeil tower. We also vistited multiple museums and monuments.
+- I have been on two alaska cruises, one when I was little, and one that was a few years ago. We got to see the glaciers and the interesting landscapes.
+- I went to Europe two years ago, visting Paris, and we went up the eiffel tower and also vistited multiple museums and monuments.
 
 
 <comment>
@@ -109,30 +117,3 @@ Assign the one-per-line front matter list for the gallery iteration.
   </div>
   {% endfor %}
 </div>
-<!-- Section 3: Image Galley is made using Style and HTML and GitHub /images -->
-
-
-<style>
-    .image-gallery {
-        display: flex;
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        gap: 10px;
-        }
-
-
-    .image-gallery img {
-        max-height: 150px;
-        object-fit: cover;
-        border-radius: 5px;
-    }
-</style>
-
-
-<!-- This grid_container class is used by CSS styling and the id is used by JavaScript connection -->
-<div class="grid-container" id="grid_container">
-    <!-- content will be added here by JavaScript -->
-</div> 
-<img src="{{site.baseurl}}/images/about/IMG_4600" alt="First image">
-<img src="{{site.baseurl}}/images/about/IMG_4198.jpg" alt="Second image">
-<img src="{{site.baseurl}}/images/about/MY BROTHER.jpg" alt="Second image">
